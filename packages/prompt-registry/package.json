@@ -1,0 +1,5 @@
+{
+  "name": "@enterprise-job-applier/prompt-registry",
+  "version": "1.0.0",
+  "main": "index.js"
+}

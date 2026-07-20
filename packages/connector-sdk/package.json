@@ -1,0 +1,5 @@
+{
+  "name": "@enterprise-job-applier/connector-sdk",
+  "version": "1.0.0",
+  "main": "index.js"
+}
